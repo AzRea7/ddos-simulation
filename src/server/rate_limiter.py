@@ -1,5 +1,3 @@
-# src/server/rate_limiter.py
-
 import time
 from collections import defaultdict, deque
 from typing import Deque, Dict

@@ -1,5 +1,3 @@
-# scripts/run_server.ps1
-
 param(
     [int]$Port = 5000
 )
@@ -15,5 +13,4 @@ if (Test-Path $venvActivate) {
     exit 1
 }
 
-# Run app as a module so relative imports work
 python -m src.server.app

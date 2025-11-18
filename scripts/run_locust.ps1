@@ -1,10 +1,8 @@
-# scripts/run_locust.ps1
-
 param(
-    [string]$Host = "http://localhost:5000"
+    [string]$TargetHost = "http://localhost:5000"
 )
 
-Write-Host "Activating venv and starting Locust against $Host ..."
+Write-Host "Activating venv and starting Locust against $TargetHost ..."
 
 # Activate virtual environment
 $venvActivate = ".\venv\Scripts\activate.ps1"
@@ -15,5 +13,4 @@ if (Test-Path $venvActivate) {
     exit 1
 }
 
-# Start Locust with our locustfile
-locust -f src/load_test/locustfile.py --host=$Host
+locust -f src/load_test/locustfile.py --host=$TargetHost

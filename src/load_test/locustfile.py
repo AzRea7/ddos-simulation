@@ -1,5 +1,3 @@
-# src/load_test/locustfile.py
-
 from locust import HttpUser, task, between
 
 

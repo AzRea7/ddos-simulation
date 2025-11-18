@@ -1,5 +1,3 @@
-# src/server/app.py
-
 import logging
 import time
 from typing import Any, Dict
@@ -8,7 +6,6 @@ from flask import Flask, request, abort, jsonify
 
 from .rate_limiter import rate_limiter
 
-# Toggle this to quickly enable/disable mitigation for your experiments.
 ENABLE_RATE_LIMITING: bool = True
 
 # Configure logging
@@ -78,6 +75,5 @@ def status() -> Dict[str, Any]:
 
 
 if __name__ == "__main__":
-    # Run as a module: python -m src.server.app
     logger.info("Starting Flask server on http://0.0.0.0:5000")
     app.run(host="0.0.0.0", port=5000)
